@@ -12,7 +12,7 @@ This project compares seven machine learning classifiers on the **AI4I 2020 Pred
 1. **Binary classification** — will the machine fail? (`Machine failure`)
 2. **Multiclass classification** — which failure type? (`Failure Type`: TWF, HDF, PWF, OSF, RNF, or No Failure)
 
-## Key Results (from the paper)
+## Results
 
 | Model | Binary Accuracy | Binary Macro-F1 | Multiclass Macro-F1 |
 |---|---|---|---|
@@ -24,7 +24,10 @@ This project compares seven machine learning classifiers on the **AI4I 2020 Pred
 | K-Nearest Neighbors | — | — | — |
 | Naive Bayes | — | — | — |
 
-Random Forest was the strongest overall model. The multiclass task is considerably harder: the rarest failure types are the most frequently missed, which the paper discusses in detail.
+Dataset: AI4I 2020 predictive maintenance dataset.
+
+- Binary failure classification: Random Forest performed best - 98.70% accuracy, 89.18% macro-F1.
+- Multiclass failure-type classification: macro-F1 57.26%; the rarest failure types are the hardest to detect.
 
 ## Dataset
 
