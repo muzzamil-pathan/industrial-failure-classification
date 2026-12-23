@@ -49,3 +49,14 @@ The script trains all seven classifiers, evaluates them on a held-out test set, 
 
 **Muzzamil Pathan** — PhD Candidate in Software Development, University of Fairfax
 🌐 [muzzamilpathan.com](https://muzzamilpathan.com) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=ctSanOMAAAAJ) · [ORCID](https://orcid.org/0009-0002-2578-6188)
+
+
+## Limitations
+
+- Results are from the AI4I 2020 dataset only; performance on real plant data may differ.
+- Multiclass macro-F1 (57.26%) is well below binary performance (98.70% accuracy, 89.18% macro-F1), so rare failure types remain the hardest to classify and should not be judged by accuracy alone.
+- Seven classifiers were compared; other model families and imbalance-handling strategies were outside the scope of the published study.
+
+## How to Cite
+
+Rind, M. M., Bhatti, S. F., Pathan, M., & Hyder, M. (2026). A Comparative Analysis of Machine Learning Techniques for Industrial Failure Classification. *Journal of Magnetism and Its Applications*, *6*(2), 281-295. Published November 30, 2026. https://www.jourmag.org/index.php/jma/article/view/177
